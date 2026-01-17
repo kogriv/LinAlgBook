@@ -1,3 +1,10 @@
+> **Note:** This is a personal copy of [mikexcohen/LinAlgBook](https://github.com/mikexcohen/LinAlgBook)
+> by Mike X Cohen. I maintain this copy for my own learning and modifications.
+> All credit for the original work goes to the author.
+> This is not an official fork — just my personal working copy.
+
+---
+
 # Linear algebra book
 
 This is all the code that accompanies the book "Linear Algebra: Theory, Intuition, Code"
